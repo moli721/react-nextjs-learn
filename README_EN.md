@@ -296,7 +296,7 @@ This project is licensed under the [MIT License](LICENSE).
 
 - **Issues**: [GitHub Issues](https://github.com/moli721/react-nextjs-learn/issues)
 - **Discussions**: [GitHub Discussions](https://github.com/moli721/react-nextjs-learn/discussions)
-- **Live Demo**: [https://react-nextjs-learn.vercel.app](https://react-nextjs-learn.vercel.app) (update after deployment)
+- **Live Demo**: [https://react-nextjs-learn.vercel.app](https://react-nextjs-learn.vercel.app)
 
 ---
 
