@@ -12,7 +12,7 @@
 
 "use client"; // 标记为客户端组件
 
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
@@ -37,7 +37,7 @@ export function ClientStockList() {
   const [clientTime, setClientTime] = useState(new Date().toLocaleTimeString());
 
   // ✅ 可以使用 useEffect
-  useState(() => {
+  useEffect(() => {
     // 可以访问浏览器 API
     const timer = setInterval(() => {
       setClientTime(new Date().toLocaleTimeString());

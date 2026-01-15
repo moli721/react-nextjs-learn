@@ -84,7 +84,7 @@
 
 ```bash
 # 1. 克隆仓库
-git clone https://github.com/moli721/react-nextjs-learn.git
+git clone https://github.com/你的用户名/react-nextjs-learn.git
 cd react-nextjs-learn
 
 # 2. 安装依赖
@@ -200,7 +200,7 @@ react-nextjs-learn/
 
 点击下方按钮直接部署到 Vercel：
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/moli721/react-nextjs-learn)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/你的用户名/react-nextjs-learn)
 
 ### 方式二：手动部署
 
@@ -297,9 +297,9 @@ react-nextjs-learn/
 
 ## 💬 联系方式
 
-- **Issues**: [GitHub Issues](https://github.com/moli721/react-nextjs-learn/issues)
-- **讨论**: [GitHub Discussions](https://github.com/moli721/react-nextjs-learn/discussions)
-- **在线演示**: [https://react-nextjs-learn.vercel.app](https://react-nextjs-learn.vercel.app) (部署后更新)
+- **Issues**: [GitHub Issues](https://github.com/你的用户名/react-nextjs-learn/issues)
+- **讨论**: [GitHub Discussions](https://github.com/你的用户名/react-nextjs-learn/discussions)
+- **在线演示**: [https://你的项目名.vercel.app](https://你的项目名.vercel.app)
 
 ---
 
